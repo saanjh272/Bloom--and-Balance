@@ -1,0 +1,438 @@
+main {
+ text-align: center;
+ max-width: 800px;
+ margin: 0 auto;
+ padding: 20px;
+}
+
+main h2, main p, section {
+ text-align: center;
+}
+
+main ul {
+display: inline-block;
+text-align: left;
+}
+
+body {
+ margin: 0 ; 
+background-color:#fcfbfa ;
+color: rgb(81, 25, 43);
+}
+
+header {
+  
+ background-image: url(images/banner.png); 
+ background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 300px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+Navigation
+nav {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+gap: 15px;
+background-color: rgb(252, 252, 252);
+padding: 15px;
+}
+
+nav a {
+display: inline-flex;
+ align-items: center;
+justify-content: center;
+ background-color: #f1ddc9;
+color: #f6678d;
+padding: 10px 20px;
+border-radius: 30px;
+ text-decoration: none;
+font-family: "Fredoka", sans-serif;
+font-weight: bold;
+font-size: 15px;
+white-space: nowrap;
+}
+
+nav a:hover {
+background-color: rgb(236, 214, 241);
+ color: rgb(237, 94, 142);
+}
+
+nav a.nav-logo-link {
+background-color: transparent;
+padding: 0;
+}
+
+.nav-logo {
+ height: 40px;
+ width: auto;
+display: block;
+}
+nav a {
+margin: 0; 
+line-height: 1;
+}
+
+
+
+main {
+padding: 30px;
+}
+
+
+
+
+Footer
+footer {
+background-color: beige;
+text-align: center;
+padding: 20px;
+margin-top:40px ;
+
+}
+
+
+
+Welcome section
+.welcome {
+text-align: center;
+padding: 50px 20px;
+}
+
+.welcome h2 {
+font-size: 36px;
+margin-bottom: 15px;
+}
+
+.welcome p {
+font-size: 18px;
+ max-width: 650px;
+margin: 0 auto;
+}
+
+
+
+
+Body Area
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #f9bcc3 0%, #f5cabc 50%, #cad8e8 100%);
+    background-attachment: fixed;
+}
+
+
+
+
+Study
+
+.study-intro {
+text-align: center;
+max-width: 700px;
+ margin: 50px auto 30px;
+padding: 20px;
+}
+
+.study-intro h2 {
+font-size: 32px;
+margin-bottom: 15px;
+}
+
+.study-intro p {
+line-height: 1.7;
+}
+
+.study-methods {
+display: flex;
+flex-direction: column;
+align-items: center;
+width: 100%;
+}
+
+
+.study-cards {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 25px;
+margin-top: 25px;
+}
+
+.study-card {
+width: 190px;
+min-height: 180px;
+padding: 25px;
+border-radius: 25px;
+background-color: #f8eaf1;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+
+.study-icon {
+font-size: 35px;
+margin-bottom: 8px;
+text-align:center ;
+justify-content: center;
+}
+
+.study-card h3 {
+margin: 5px 0;
+}
+
+.study-card p {
+line-height: 1.5;
+font-size: 14px;
+}
+
+.study-grid {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 25px;
+flex-wrap: wrap;
+width: 100%;
+margin: 0 auto;
+}
+
+.study-card {
+flex: 1;
+min-width: 220px;
+max-width: 280px;
+background: #ffffff;
+padding: 25px 20px;
+border-radius: 20px;
+border: 3px solid #e7d1f3;
+text-align: center;
+box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.study-card:nth-child(1) { transform: rotate(-2deg); }
+.study-card:nth-child(2) { transform: rotate(1deg); }
+.study-card:nth-child(3) { transform: rotate(-1deg); }
+
+.study-card:hover {
+transform: translateY(-8deg) rotate(0deg) scale(1.02);
+box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+border-color: #f6678d;
+}
+
+.study-section {
+    position: relative;
+    width: 100%;
+}
+
+.corner-decor {
+    position: absolute;
+    top: 0;
+    right: 20px;
+    width: 120px;
+    height: auto;
+    pointer-events: none;
+}
+
+
+
+
+
+
+
+
+
+Selfcare area
+
+.selfcare-nav {
+display: flex;
+justify-content: space-between;
+ align-items: center;
+padding: 15px 30px;
+background-color: rgb(252, 252, 252);
+}
+
+.selfcare-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.selfcare-intro {
+display: flex;
+align-items: center;
+gap: 30px;
+text-align: left;
+}
+
+.intro-text {
+flex: 1;
+}
+
+.intro-text h2 {
+font-size: 28px;
+margin-bottom: 15px;
+}
+
+.intro-text p {
+line-height: 1.6;
+font-size: 16px;
+}
+
+.intro-images img {
+    width: 80px !important;
+    height: 80px !important;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.section-divider {
+border: 0;
+height: 2px;
+background-color: #e7d1f3;
+margin: 40px 0;
+}
+.recommendations h2 {
+text-align: center;
+margin-bottom: 25px;
+}
+
+.genre-grid {
+   display:flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: stretch;
+   gap: 20px;
+   width:100%;
+}
+
+
+
+
+.genre-card {
+   flex:1;
+   max-width: 300px;
+   background-color: #ffffff;
+   padding: 20px;
+   border-radius: 20px;
+   text-align: center;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+
+
+
+
+
+
+.genre-img {
+ width: 100%;
+height: 150px;
+object-fit: cover;
+border-radius: 12px;
+margin-bottom: 12px;
+}
+
+.genre-card h3 {
+margin: 10px 0;
+font-size: 18px;
+}
+
+.genre-card p {
+font-size: 14px;
+line-height: 1.4;
+}
+
+
+
+
+
+
+Organiser
+
+.organiser-intro {
+ text-align: center;
+max-width: 700px;
+margin: 0 auto;
+}
+
+.organiser-intro h2 {
+font-size: 28px;
+margin-bottom: 15px;
+}
+
+.organiser-intro p {
+font-size: 16px;
+line-height: 1.6;
+}
+
+
+.schedule-section h2 {
+text-align: center;
+margin-bottom: 25px;
+}
+
+.notes-board {
+display: flex;
+justify-content: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+
+.sticky-note {
+flex: 1;
+min-width: 220px;
+max-width: 280px;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.08);
+transform: rotate(-1deg);
+transition: transform 0.2s ease;
+}
+
+.sticky-note:hover {
+transform: rotate(0deg) scale(1.03);
+}
+
+.sticky-note h3 {
+margin-bottom: 15px;
+font-size: 18px;
+border-bottom: 2px dashed rgba(0, 0, 0, 0.15);
+padding-bottom: 8px;
+}
+
+.sticky-note ul {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+.sticky-note li {
+font-size: 14px;
+margin-bottom: 10px;
+line-height: 1.4;
+}
+
+
+.blue-note {
+background-color: #f6abc0;
+transform: rotate(1deg);
+}
+
+.pink-note {
+background-color: #ffdac1;
+transform: rotate(-2deg);
+}
+
+.yellow-note {
+background-color: #d0bfe1;
+transform: rotate(2deg);
+}
+
+
+
